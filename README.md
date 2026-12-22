@@ -1,5 +1,7 @@
 # Dragon Age: Origins – česká lokalizace včetně DLC pro Xbox 360
 
+> **Rozsah návodu** — Kontejnery LIVE a PIRS a archiv s metadaty DLC nejsou distribuovány. Pro postup níže potřebujete vlastní oprávněné kopie. Následující postup dokumentuje původní verzi pro oprávněné uživatele. Návod neuděluje oprávnění k dalšímu šíření.
+
 Tento návod popisuje instalaci české lokalizace pro **Dragon Age: Origins** na konzolích Xbox 360 s RGH/JTAG.
 
 Lokalizace je určena pro:
@@ -13,7 +15,7 @@ Lokalizace je určena pro:
 * popisy předmětů, schopností a kouzel,
 * titulky a další herní texty.
 
-Součástí projektu je také volitelný nástroj pro počeštění názvů DLC zobrazovaných v herních nabídkách.
+Původní verze obsahovala také volitelný nástroj pro počeštění názvů DLC zobrazovaných v herních nabídkách.
 
 Instalace nevyžaduje přepisování rozbalených souborů základní hry ani úpravu `default.xex`. Lokalizace se instaluje jako samostatný obsah společně s odpovídajícím Title Update.
 
@@ -470,9 +472,9 @@ Pro návrat k původní anglické verzi:
 
 Bez zálohy původních DLC nemusí být možné bezpečně obnovit jejich původní anglické názvy.
 
-## Doporučená struktura repozitáře
+## Místní pracovní složka
 
-Soubory projektu mohou být v repozitáři uspořádány následovně:
+Následující soubory patří pouze do místní pracovní složky.
 
 ```text
 dao_xbox360_cz/
